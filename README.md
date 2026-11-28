@@ -35,3 +35,5 @@ FROM retail_transactions
 GROUP BY strftime('%Y-%m', transaction_date)
 ORDER BY 1;
 ```
+
+
