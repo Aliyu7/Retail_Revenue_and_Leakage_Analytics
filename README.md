@@ -1,6 +1,6 @@
 # # Retail Revenue & Leakage Analytics Engine
 
-An end-to-end SQLite commercial analytics project examining gross attempted transaction volume, settled net revenue, and revenue lost to cancellations and refunds across months, product categories, and customer segments.
+SQLite query to analyse order volume, revenue earn, and revenue lost die to cancellations and refunds every months; product categories, product that leads to high revenue and customer segments.
 
 ## Key Highlights
 * **Monthly Momentum:** Settled net revenue grew from `308200.0` in `2026-08` to `397200.0` in `2026-10`, while the leakage rate improved from `33.86%` to `29.35%`.
